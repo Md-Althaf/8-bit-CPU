@@ -24,3 +24,4 @@ Instruction Register – contains the current instruction.
 
 Flags – contain details regarding the outcome of functions.
 
+https://github.com/Md-Althaf/8-bit-CPU/blob/main/Images/Xor-logic-gate_circuit.png
