@@ -46,7 +46,7 @@ I have also added a video showing Nova working. In the video, the 8-bit computer
 
 I have included the program code used to calculate the Fibonacci sequence in the `Code` folder as a text document.
 
-Nova
+## Nova Docs
 
 I have also produced a new file called ‘docs.md’ which describes both the structure and constituent parts of Nova – and how they are combined to produce the 8-bit computer.
 
