@@ -45,3 +45,26 @@ Some of the transistor circuits implemented in Nova are shown below. I am constr
 I have also added a video showing Nova working. In the video, the 8-bit computer calculates the Fibonacci sequence and displays the results.
 
 I have included the program code used to calculate the Fibonacci sequence in the `Code` folder as a text document.
+
+Nova
+
+I have also produced a new file called ‘docs.md’ which describes both the structure and constituent parts of Nova – and how they are combined to produce the 8-bit computer.
+
+## How to use Nova
+
+As mentioned earlier, Nova has been created using a programme called Digital Logic Sim (developed by Sebastian Lague).
+Software
+
+### Digital Logic Sim
+https://sebastian.itch.io/digital-logic-sim
+To execute Nova on Windows:
+Download and install Digital Logic Sim.
+Download (or clone) this project.
+Open a window by pressing the keys ‘Win + R’ and type in %USERPROFILE%\AppData\LocalLow.
+Within this directory open the ‘SebastianLague’ folder.
+Then open the ‘Digital Logic Sim’ folder.
+Next open the ‘V1’ folder and then the ‘Projects’ sub-folder.
+Copy the Nova project folder (from this project) into the Projects folder.
+Finally, open Digital Logic Sim and open the Nova project.
+
+As mentioned, the repository also provides the JSON files for various circuits and parts which are used to construct Nova.
