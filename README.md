@@ -1,0 +1,26 @@
+# Nova
+
+Nova is an 8-bit computer which I am constructing to help me to fully understand how computers work and how various components interact. Both instructions and data are 8-bits in size and are used to perform a variety of functions.
+
+## Components
+
+8-bit ALU – carries out mathematical and logic functions.
+
+3 General Registers – for holding data.
+
+1 ALU register – used as the first operand for ALU functions.
+
+64 bytes of RAM – for storing and retrieving data.
+
+256 bytes of instruction storage – for holding programs.
+
+8-bit input – to allow us to input an 8-bit data value.
+
+Control Unit – interprets instructions and co-ordinates activity.
+
+Program Counter – identifies which instruction will be executed next.
+
+Instruction Register – contains the current instruction.
+
+Flags – contain details regarding the outcome of functions.
+
