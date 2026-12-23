@@ -39,3 +39,9 @@ Some of the transistor circuits implemented in Nova are shown below. I am constr
 
 ### XOR Gate
 ![XOR Gate](Images/Xor-logic-gate_circuit.png)
+
+## Fibonacci Sequence Demo
+
+I have also added a video showing Nova working. In the video, the 8-bit computer calculates the Fibonacci sequence and displays the results.
+
+I have included the program code used to calculate the Fibonacci sequence in the `Code` folder as a text document.
