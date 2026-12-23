@@ -29,18 +29,14 @@ Circuits
 
 Some of the transistor circuits implemented in Nova are shown below. I am constructing both AND and XOR gates from transistors and then using these to construct further logic gates. Other logic gates have been previously defined and their JSON definitions also provided within a digital simulation environment.
 
-Full Adder
+### Full Adder
+![Full Adder](Images/FULL-adder-circuit-design.png)
 
-"Full Adder Circuit" (./FULL-adder-circuit-design.png)
+### NAND Gate
+![NAND Gate](Images/NAND-logic-gate_circuit.png)
 
-NAND Gate
+### OR Gate
+![OR Gate](Images/OR-logic-gate_Circuit.png)
 
-"NAND Logic Gate" (./NAND-logic-gate_circuit.png)
-
-OR Gate
-
-"OR Logic Gate" (./OR-logic-gate_Circuit.png)
-
-XOR Gate
-
-"XOR Logic Gate" (./Xor-logic-gate_circuit.png)
+### XOR Gate
+![XOR Gate](Images/Xor-logic-gate_circuit.png)
