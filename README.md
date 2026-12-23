@@ -25,3 +25,22 @@ Instruction Register – contains the current instruction.
 Flags – contain details regarding the outcome of functions.
 
 https://github.com/Md-Althaf/8-bit-CPU/blob/main/Images/Xor-logic-gate_circuit.png
+Circuits
+
+Some of the transistor circuits implemented in Nova are shown below. I am constructing both AND and XOR gates from transistors and then using these to construct further logic gates. Other logic gates have been previously defined and their JSON definitions also provided within a digital simulation environment.
+
+Full Adder
+
+"Full Adder Circuit" (./FULL-adder-circuit-design.png)
+
+NAND Gate
+
+"NAND Logic Gate" (./NAND-logic-gate_circuit.png)
+
+OR Gate
+
+"OR Logic Gate" (./OR-logic-gate_Circuit.png)
+
+XOR Gate
+
+"XOR Logic Gate" (./Xor-logic-gate_circuit.png)
