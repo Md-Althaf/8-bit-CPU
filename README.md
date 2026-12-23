@@ -24,8 +24,7 @@ Instruction Register – contains the current instruction.
 
 Flags – contain details regarding the outcome of functions.
 
-https://github.com/Md-Althaf/8-bit-CPU/blob/main/Images/Xor-logic-gate_circuit.png
-Circuits
+## Circuits
 
 Some of the transistor circuits implemented in Nova are shown below. I am constructing both AND and XOR gates from transistors and then using these to construct further logic gates. Other logic gates have been previously defined and their JSON definitions also provided within a digital simulation environment.
 
