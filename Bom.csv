@@ -1,0 +1,10 @@
+Component,Estimated Quantity,Purpose,Estimated Cost (USD)
+Discrete transistors,~5000,"Build the CPU logic, registers, ALU, control unit and supporting circuits",200
+Resistors,TBD,"Current limiting, biasing and other circuit requirements",50
+LCD display,1,"Display text and calculation results",10
+4x4 LED dot matrix,1,"Display simple graphics, animations and small games like Pong",20
+Breadboards,Multiple,"Assemble, connect and test the circuits",50
+Regulated power supply,1,"Provide stable power to the circuits",110
+Ferromagnetic toroids (for core memory),~2500,"Build magnetic core memory for the computer RAM",90
+Capacitors,TBD,"Filter, decouple and stabilize power and circuits",10
+TOTAL,,,$540
