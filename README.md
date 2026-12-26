@@ -68,3 +68,8 @@ Copy the Nova project folder (from this project) into the Projects folder.
 Finally, open Digital Logic Sim and open the Nova project.
 
 As mentioned, the repository also provides the JSON files for various circuits and parts which are used to construct Nova.
+
+### Reviewer Notes: 
+Don't need to make schematics for the whole Circuit 
+as all the schematics is already there in the simulation in 'And' , 'OR' , Not , so I already attach schematic for the These logic gates so everything is made of these logic gates so 
+now it's just like solving a puzzle . 
